@@ -1,20 +1,20 @@
 {
-  "name": "iden",
-  "package": "iden",
-  "version": "1.0.0",
-  "title": "مكتبة iden — مكتبة iden للغة APL للغة APL",
-  "description": "مكتبة iden للغة APL. كلمات عربية للغة APL تلف حزمة iden.",
-  "entry": "iden_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "iden"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "iden"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-iden"
+ "name": "iden",
+ "package": "iden",
+ "version": "1.0.0",
+ "title": "مكتبة iden للغة APL",
+ "description": "مكتبة iden للغة APL. كلمات عربية للغة APL تلف حزمة iden.",
+ "entry": "iden_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "iden"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "iden"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-iden"
 }
