@@ -3,7 +3,7 @@
  "package": "iden",
  "version": "1.0.0",
  "title": "مكتبة iden للغة APL",
- "description": "مكتبة iden للغة APL. كلمات عربية للغة APL تلف حزمة iden.",
+ "description": "إدارة مجموعات بيانات مقسّمة لتدريب النماذج بأسماء عربية: توليد الأجزاء وتوزيعها بالتساوي.",
  "entry": "iden_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
